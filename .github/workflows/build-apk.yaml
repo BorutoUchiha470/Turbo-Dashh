@@ -33,9 +33,9 @@ jobs:
         run: |
           if [ -f gradlew ]; then
             chmod +x gradlew
-            ./gradlew assembleRelease --stacktrace
+            ./gradlew assembleRelease --console=plain
           else
-            gradle assembleRelease --stacktrace
+            gradle assembleRelease --console=plain
           fi
 
       - name: Upload APK
