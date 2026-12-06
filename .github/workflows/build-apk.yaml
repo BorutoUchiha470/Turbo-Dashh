@@ -24,8 +24,8 @@ jobs:
 
       - name: Download three.js
         run: |
-          curl -fL -o app/src/main/assets/three.min.js \
-            https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js
+          mkdir -p app/src/main/assets
+          curl -fL -o app/src/main/assets/three.min.js https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js
 
       - name: Build APK
         run: |
